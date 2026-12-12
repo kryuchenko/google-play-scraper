@@ -3,7 +3,7 @@ module github.com/kryuchenko/google-play-scraper/mcp
 go 1.27
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/kryuchenko/google-play-scraper v1.7.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 )
